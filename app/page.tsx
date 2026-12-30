@@ -50,12 +50,11 @@ export default function Home() {
 						Tembo
 					</a>
 					, my company thats building an ai agent tool for software engineering
-					teams—&quot;the background coding agents company&quot;
+					teams—&quot;run any coding agent in the cloud&quot;
 				</p>
 			</div>
 			<p className='mt-4'>
-				previously worked at various venture-backed startups since 2019. No wins
-				yet :)
+				previously worked at various venture-backed startups since 2019.
 			</p>
 
 			<div className='flex flex-col gap-6 mt-20'>
